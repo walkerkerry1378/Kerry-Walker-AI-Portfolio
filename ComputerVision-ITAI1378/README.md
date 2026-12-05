@@ -4,8 +4,8 @@
 This course focuses on computer vision, image processing, object detection, and practical AI applications.
 
 ## Course Assignments
-- [L01 – Computer Vision Assignment](L01_KerryWalker_ITAI1378.pdf)
-- [L04 – Chihuahua or Muffin](L04_Kerry%20Walker_ITAI_1378.pdf)
+- [Lab 05 – Chihuahua or Muffin: CNN Image Classification](Lab05_CNN_1_Chihuahua_or_Muffin%20%282%29.ipynb)
+- [Lab 05 – Reflection Journal](L05_KerryWalker_ITAI_1378%20%283%29.pdf)
 - [Lab 06 – Object Detection and Image Segmentation](Kerry_Walker_Lab_06.ibyn.ipynb)
 
 ## Final Project
