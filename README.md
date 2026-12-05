@@ -20,7 +20,7 @@ I am an Artificial Intelligence student at Houston Community College pursuing an
 ## Featured Courses & Projects
 
 ### Computer Vision and AI (ITAI 1378)
-
+[View Computer Vision Course Portfolio](./ComputerVision-ITAI1378/README.md)
 Applying computer vision techniques to analyze images and solve real-world problems.
 
 - [SmartPark - Parking Occupancy Detector](https://github.com/walkerkerry1378/Smartpark-Parking-Occupancy-Detector)
