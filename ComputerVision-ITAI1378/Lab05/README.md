@@ -17,3 +17,15 @@ This lab explores image classification using convolutional neural networks (CNNs
 - Google Colab
 - Convolutional Neural Networks
 - Computer Vision
+## Results and Findings
+- Completed a six-epoch CNN training experiment.
+- Training accuracy: 96.67%.
+- Validation accuracy: 96.67%.
+- Training loss: 0.0917.
+- Validation loss: 0.0920.
+
+## How to Run
+1. Open the Jupyter Notebook in Google Colab.
+2. Install the required dependencies.
+3. Run the notebook cells in order.
+4. Review the classification results.
