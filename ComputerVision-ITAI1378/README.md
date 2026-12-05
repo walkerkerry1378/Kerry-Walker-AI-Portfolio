@@ -6,7 +6,7 @@ This course focuses on computer vision, image processing, object detection, and 
 ## Course Assignments
 - [L01 – Computer Vision Assignment](L01_KerryWalker_ITAI1378.pdf)
 - [L04 – Chihuahua or Muffin](L04_Kerry%20Walker_ITAI_1378.pdf)
-- Lab 06 – Jupyter Notebook
+- [Lab 06 – Object Detection and Image Segmentation](Kerry_Walker_Lab_06.ibyn.ipynb)
 
 ## Final Project
 
